@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0463-island-perimeter) |
 | [0495-teemo-attacking](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0495-teemo-attacking) |
+| [0525-contiguous-array](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0525-contiguous-array) |
 | [0695-max-area-of-island](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0733-flood-fill) |
 | [0819-most-common-word](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0819-most-common-word) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0268-missing-number) |
 | [0409-longest-palindrome](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0409-longest-palindrome) |
+| [0525-contiguous-array](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0525-contiguous-array) |
 | [0819-most-common-word](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0888-fair-candy-swap) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0525-contiguous-array](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0525-contiguous-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0930-binary-subarrays-with-sum) |
 | [3903-smallest-stable-index-i](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/3903-smallest-stable-index-i) |
 ## Stack
