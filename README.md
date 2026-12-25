@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0125-valid-palindrome) |
 | [0392-is-subsequence](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0409-longest-palindrome) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0819-most-common-word](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1189-maximum-number-of-balloons](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/1189-maximum-number-of-balloons) |
