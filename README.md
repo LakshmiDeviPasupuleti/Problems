@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0283-move-zeroes) |
 | [0417-pacific-atlantic-water-flow](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0463-island-perimeter](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0463-island-perimeter) |
+| [0495-teemo-attacking](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0495-teemo-attacking) |
 | [0695-max-area-of-island](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0733-flood-fill) |
 | [0819-most-common-word](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0819-most-common-word) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0495-teemo-attacking](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0495-teemo-attacking) |
 | [0867-transpose-matrix](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/1688-count-of-matches-in-tournament) |
 | [1920-build-array-from-permutation](https://github.com/LakshmiDeviPasupuleti/Problems/tree/master/1920-build-array-from-permutation) |
